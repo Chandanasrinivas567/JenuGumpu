@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">जेनु-गुंपु</string>
+    <string name="dashboard">डैशबोर्ड</string>
+    <string name="harvest_log">हसल लॉग</string>
+    <string name="grading_tool">ग्रेडिंग टूल</string>
+    <string name="batch_tracking">बैच ट्रैकिंग</string>
+    <string name="price_monitor">मूल्य मॉनिटर</string>
+    <string name="floral_source">पुष्पीय स्रोत</string>
+    <string name="quantity">मात्रा (किग्रा)</string>
+    <string name="save">सहेजें</string>
+    <string name="edit">संपादित करें</string>
+    <string name="batch_id">बैच आईडी</string>
+    <string name="generate_batch_id">बैच आईडी जनरेट करें</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_cart">कार्ट</string>
+    <string name="nav_orders">ऑर्डर</string>
+    <string name="title_settings">सेटिंग्स</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_dark_mode">डार्क मोड</string>
+    <string name="settings_notifications">सूचनाएं</string>
+    <string name="title_producer_dashboard">उत्पादक डैशबोर्ड</string>
+    <string name="title_trace_origin">मूल ट्रेस करें</string>
+    <string name="title_verify_purity">शुद्धता सत्यापित करें</string>
+    <string name="title_adopt_hive">हाइव अपनाएं</string>
+</resources>

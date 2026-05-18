@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/bg_orange">
+
+    <ImageView
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:src="@drawable/splash_logo"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to the Community!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#E65100"
+        android:layout_marginBottom="16dp"
+        android:textAlignment="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How it works:\n1. Buyers can browse and purchase organic honey.\n2. Producers can use the Dashboard tools to log harvests."
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp"
+        android:lineSpacingExtra="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No Internet? No Problem!\nJenu-Gumpu works in offline mode. The catalog and your producer data are cached locally. Just keep the app open; it will automatically sync when you reconnect!"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        android:textColor="#388E3C"
+        android:layout_marginBottom="32dp"
+        android:lineSpacingExtra="4dp"/>
+
+    <Button
+        android:id="@+id/btnContinue"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Start Exploring" />
+</LinearLayout>

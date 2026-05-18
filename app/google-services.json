@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "348443141372",
+    "project_id": "jenu-gumpu-a5892",
+    "storage_bucket": "jenu-gumpu-a5892.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348443141372:android:f185ce8bcd4f1609fa6379",
+        "android_client_info": {
+          "package_name": "com.jenugroup.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv-cBaWSL_zLIa1REP877OfDwSRnMXpoE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

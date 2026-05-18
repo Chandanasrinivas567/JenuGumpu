@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/bg_orange">
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@android:drawable/ic_menu_add"
+        android:layout_marginBottom="24dp"
+        android:tint="#E65100"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Adopt a Bee Hive"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#E65100"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Support rural beekeepers by sponsoring a colony!\n\n₹1,000 / month\n\nYou get:\n- Monthly updates on your hive's health.\n- 1kg of pure honey delivered to you every 3 months.\n- Direct chat with your sponsored beekeeper."
+        android:textSize="18sp"
+        android:layout_marginBottom="32dp"
+        android:lineSpacingExtra="6dp"/>
+
+    <Button
+        android:id="@+id/btnSponsor"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Sponsor Now"
+        android:textSize="18sp"
+        android:backgroundTint="#E65100"/>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber_600">#FFB300</color>
+    <color name="bg_orange">#2C2216</color>
+    <color name="bg_green">#1B2E21</color>
+    <color name="bg_blue">#132433</color>
+    <color name="bg_blue2">#152838</color>
+    <color name="bg_gray">#2A2A2A</color>
+    <color name="bg_indigo">#1C1E36</color>
+</resources>

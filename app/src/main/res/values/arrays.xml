@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="grades_array">
+        <item>A - Premium</item>
+        <item>B - Standard</item>
+        <item>C - Fair</item>
+    </string-array>
+    
+    <string-array name="floral_sources_array">
+        <item>Wildflower</item>
+        <item>Acacia</item>
+        <item>Eucalyptus</item>
+        <item>Litchi</item>
+        <item>Mustard</item>
+        <item>Tulsi</item>
+        <item>Coffee Blossom</item>
+        <item>Jamun</item>
+    </string-array>
+</resources>

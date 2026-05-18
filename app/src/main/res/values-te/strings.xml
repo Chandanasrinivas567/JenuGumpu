@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">జేను-గుంపు</string>
+    <string name="dashboard">డాష్‌బోర్డ్</string>
+    <string name="harvest_log">హార్వెస్ట్ లాగ్</string>
+    <string name="grading_tool">గ్రేడింగ్ సాధనం</string>
+    <string name="batch_tracking">బ్యాచ్ ట్రాకింగ్</string>
+    <string name="price_monitor">ధర మానిటర్</string>
+    <string name="floral_source">పూల మూలం</string>
+    <string name="quantity">పరిమాణం (కిలోలు)</string>
+    <string name="save">సేవ్</string>
+    <string name="edit">సవరించండి</string>
+    <string name="batch_id">బ్యాచ్ ఐడీ</string>
+    <string name="generate_batch_id">బ్యాచ్ ఐడీ సృష్టించండి</string>
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_cart">కార్ట్</string>
+    <string name="nav_orders">ఆర్డర్లు</string>
+    <string name="title_settings">సెట్టింగ్‌లు</string>
+    <string name="settings_language">భాష</string>
+    <string name="settings_dark_mode">డార్క్ మోడ్</string>
+    <string name="settings_notifications">నోటిఫికేషన్‌లు</string>
+    <string name="title_producer_dashboard">నిర్మాత డాష్‌బోర్డ్</string>
+    <string name="title_trace_origin">మూలాన్ని కనుగొనండి</string>
+    <string name="title_verify_purity">స్వచ్ఛతను ధృవీకరించండి</string>
+    <string name="title_adopt_hive">హైవ్‌ను దత్తత తీసుకోండి</string>
+</resources>

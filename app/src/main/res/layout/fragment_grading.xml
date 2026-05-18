@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".ui.grading.GradingFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Honey Grading Criteria"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grade A - Premium"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+            
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Moisture: &lt; 18%\nColor: Light to Extra Light Amber\nFlavor: Clean, free from off-flavors"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grade B - Standard"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+            
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Moisture: 18% - 20%\nColor: Amber\nFlavor: Fairly clean, slight off-flavors acceptable"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Grade C - Fair"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+            
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Moisture: &gt; 20%\nColor: Dark Amber\nFlavor: Noticeable off-flavors or slight fermentation"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+</ScrollView>

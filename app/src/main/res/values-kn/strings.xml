@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ಜೇನು-ಗುಂಪು</string>
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_cart">ಕಾರ್ಟ್</string>
+    <string name="nav_orders">ಆದೇಶಗಳು</string>
+    <string name="title_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="settings_dark_mode">ಡಾರ್ಕ್ ಮೋಡ್</string>
+    <string name="settings_notifications">ಅಧಿಸೂಚನೆಗಳು</string>
+    <string name="title_producer_dashboard">ಉತ್ಪಾದಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="title_trace_origin">ಮೂಲವನ್ನು ಪತ್ತೆಹಚ್ಚಿ</string>
+    <string name="title_verify_purity">ಶುದ್ಧತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="title_adopt_hive">ಜೇನುಗೂಡನ್ನು ದತ್ತು ತೆಗೆದುಕೊಳ್ಳಿ</string>
+    <string name="weather_based_prediction">ಹವಾಮಾನ ಆಧಾರಿತ ಮುನ್ಸೂಚನೆ</string>
+    <string name="nearby_market_comparison">ಹತ್ತಿರದ ಮಾರುಕಟ್ಟೆ ಹೋಲಿಕೆ</string>
+    <string name="seasonal_demand_analysis">ಋತುಮಾನದ ಬೇಡಿಕೆಯ ವಿಶ್ಲೇಷಣೆ</string>
+    <string name="festival_demand_forecasting">ಹಬ್ಬದ ಬೇಡಿಕೆಯ ಮುನ್ಸೂಚನೆ</string>
+    <string name="smart_alert_price_surge">ಸ್ಮಾರ್ಟ್ ಎಚ್ಚರಿಕೆ: ಬೆಲೆ ಏರಿಕೆ!</string>
+</resources>
